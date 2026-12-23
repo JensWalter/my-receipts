@@ -39,15 +39,15 @@
 ./2018/ca/retail/wholefoods_20180908_014.pdf
 ./2018/ca/tourist attraction/seatosky_20180908_005.pdf
 ./2018/ca/tourist attraction/seatosky_20180908_009.pdf
-./2018/cn/cafe/20181024.pdf
 ./2018/cn/cafe/20181024_002.pdf
 ./2018/cn/cafe/20181024_007.pdf
 ./2018/cn/cafe/20181024_011.pdf
 ./2018/cn/cafe/20181024_014.pdf
 ./2018/cn/cafe/20181024_016.pdf
-./2018/cn/cafe/20181024_018.pdf
 ./2018/cn/cafe/20181024_018_1.pdf
 ./2018/cn/cafe/20181024_018_2.pdf
+./2018/cn/cafe/20181024_018.pdf
+./2018/cn/cafe/20181024.pdf
 ./2018/cn/hotel/kuntai-201605.pdf
 ./2018/cn/public transport/20181024_001.pdf
 ./2018/cn/public transport/20181024_003.pdf
@@ -74,8 +74,8 @@
 ./2018/de/hotel/20181024_Ibis Styles Konstanz.pdf
 ./2018/de/hotel/20181024_THE MADISON HAMBURG.pdf
 ./2018/de/hotel/20181103_THE MADISON HAMBURG.pdf
-./2018/de/hotel/20181117_THE MADISON HAMBURG.pdf
 ./2018/de/hotel/20181117_THE MADISON HAMBURG_001.pdf
+./2018/de/hotel/20181117_THE MADISON HAMBURG.pdf
 ./2018/de/hotel/madison_481788.pdf
 ./2018/de/hotel/madison_483390.pdf
 ./2018/de/hotel/madison_484265.pdf
@@ -90,40 +90,6 @@
 ./2018/de/public transport/93K1WR.pdf
 ./2018/de/public transport/9PYMPC.pdf
 ./2018/de/public transport/AEXVDX.pdf
-./2018/de/public transport/BG32CB.pdf
-./2018/de/public transport/CCGTTH.pdf
-./2018/de/public transport/CWUCP1.pdf
-./2018/de/public transport/DKK1U1.pdf
-./2018/de/public transport/EAOKVW.pdf
-./2018/de/public transport/ETW1ZY.pdf
-./2018/de/public transport/GUY1PY.pdf
-./2018/de/public transport/H1U2U2.pdf
-./2018/de/public transport/HQYCNA.pdf
-./2018/de/public transport/KNSM2D.pdf
-./2018/de/public transport/KYVTXA.pdf
-./2018/de/public transport/N8VFR7.pdf
-./2018/de/public transport/NOMTX1.pdf
-./2018/de/public transport/OG4EB6.pdf
-./2018/de/public transport/P6RODO.pdf
-./2018/de/public transport/P9B8K1.pdf
-./2018/de/public transport/PTPH2L.pdf
-./2018/de/public transport/PYOPWY.pdf
-./2018/de/public transport/QLVRMR.pdf
-./2018/de/public transport/R9MNS4.pdf
-./2018/de/public transport/RHV2QH.pdf
-./2018/de/public transport/SGNAYY.pdf
-./2018/de/public transport/SMD3BF.pdf
-./2018/de/public transport/SYGLKK.pdf
-./2018/de/public transport/TENQZP.pdf
-./2018/de/public transport/TQX1M9.pdf
-./2018/de/public transport/TTT9RG.pdf
-./2018/de/public transport/U622FD.pdf
-./2018/de/public transport/V6QLE8.pdf
-./2018/de/public transport/VBA9YC.pdf
-./2018/de/public transport/VK4H1N.pdf
-./2018/de/public transport/VPZ9R9.pdf
-./2018/de/public transport/Y937EM.pdf
-./2018/de/public transport/YXSHKW.pdf
 ./2018/de/public transport/bahn-1HZ9O3.pdf
 ./2018/de/public transport/bahn-6GS7GQ.pdf
 ./2018/de/public transport/bahn-74FCV9.pdf
@@ -162,9 +128,43 @@
 ./2018/de/public transport/bahn-XOM7NH.pdf
 ./2018/de/public transport/bahn-Y2UERZ.pdf
 ./2018/de/public transport/bahn-Z2N4WC.pdf
+./2018/de/public transport/BG32CB.pdf
+./2018/de/public transport/CCGTTH.pdf
+./2018/de/public transport/CWUCP1.pdf
+./2018/de/public transport/DKK1U1.pdf
+./2018/de/public transport/EAOKVW.pdf
+./2018/de/public transport/ETW1ZY.pdf
+./2018/de/public transport/GUY1PY.pdf
+./2018/de/public transport/H1U2U2.pdf
+./2018/de/public transport/HQYCNA.pdf
 ./2018/de/public transport/hvv-2543543543.pdf
 ./2018/de/public transport/hvv-35645436356.pdf
+./2018/de/public transport/KNSM2D.pdf
+./2018/de/public transport/KYVTXA.pdf
+./2018/de/public transport/N8VFR7.pdf
+./2018/de/public transport/NOMTX1.pdf
+./2018/de/public transport/OG4EB6.pdf
+./2018/de/public transport/P6RODO.pdf
+./2018/de/public transport/P9B8K1.pdf
+./2018/de/public transport/PTPH2L.pdf
+./2018/de/public transport/PYOPWY.pdf
+./2018/de/public transport/QLVRMR.pdf
+./2018/de/public transport/R9MNS4.pdf
+./2018/de/public transport/RHV2QH.pdf
+./2018/de/public transport/SGNAYY.pdf
+./2018/de/public transport/SMD3BF.pdf
+./2018/de/public transport/SYGLKK.pdf
+./2018/de/public transport/TENQZP.pdf
+./2018/de/public transport/TQX1M9.pdf
+./2018/de/public transport/TTT9RG.pdf
+./2018/de/public transport/U622FD.pdf
+./2018/de/public transport/V6QLE8.pdf
+./2018/de/public transport/VBA9YC.pdf
+./2018/de/public transport/VK4H1N.pdf
+./2018/de/public transport/VPZ9R9.pdf
 ./2018/de/public transport/vrs-3576214365.pdf
+./2018/de/public transport/Y937EM.pdf
+./2018/de/public transport/YXSHKW.pdf
 ./2018/de/restaurant/20180909.pdf
 ./2018/de/restaurant/20180915_001.pdf
 ./2018/de/restaurant/bonngout-454325362536.pdf
@@ -174,48 +174,48 @@
 ./2018/de/restaurant/deandavid_147717.pdf
 ./2018/de/restaurant/eltarascon_20181208_002.pdf
 ./2018/de/restaurant/indiancrown_20180812.pdf
+./2018/de/restaurant/jimblock_20181208_009.pdf
+./2018/de/restaurant/jimblock_20181222_004.pdf
+./2018/de/restaurant/jimblock_20181222_006.pdf
 ./2018/de/restaurant/jimblock-135420543.pdf
 ./2018/de/restaurant/jimblock-20181103.pdf
 ./2018/de/restaurant/jimblock-20181117.pdf
 ./2018/de/restaurant/jimblock-2435345.pdf
 ./2018/de/restaurant/jimblock-5453q54.pdf
-./2018/de/restaurant/jimblock_20181208_009.pdf
-./2018/de/restaurant/jimblock_20181222_004.pdf
-./2018/de/restaurant/jimblock_20181222_006.pdf
-./2018/de/restaurant/losteria-435326542345.pdf
 ./2018/de/restaurant/losteria_20181222_005.pdf
+./2018/de/restaurant/losteria-435326542345.pdf
+./2018/de/restaurant/mcdonalds_20181222_005.pdf
 ./2018/de/restaurant/mcdonalds-20181117.pdf
 ./2018/de/restaurant/mcdonalds-213432543543.pdf
 ./2018/de/restaurant/mcdonalds-2432542345.pdf
 ./2018/de/restaurant/mcdonalds-5435652354.pdf
-./2018/de/restaurant/mcdonalds_20181222_005.pdf
 ./2018/de/restaurant/morrison-20181103_002.pdf
 ./2018/de/restaurant/peterpane_20181027.pdf
 ./2018/de/restaurant/phoviet_38469.pdf
 ./2018/de/restaurant/roses-453453.pdf
 ./2018/de/restaurant/swissbreak-12143242354.pdf
 ./2018/de/restaurant/swissbreak-20181117.pdf
-./2018/de/retail/20180811.pdf
 ./2018/de/retail/20180811_001.pdf
-./2018/de/retail/EPSON089.PDF
-./2018/de/retail/Edeka-764.pdf
+./2018/de/retail/20180811.pdf
 ./2018/de/retail/dm-20181103_003.pdf
 ./2018/de/retail/dm-5376524547654.pdf
+./2018/de/retail/Edeka-764.pdf
+./2018/de/retail/EPSON089.PDF
 ./2018/de/retail/hm-324235435.pdf
 ./2018/de/retail/hm-8657767665.pdf
 ./2018/de/retail/hub-1243253424.pdf
-./2018/de/retail/mediamarkt-20181026_001.pdf
 ./2018/de/retail/mediamarkt_230433.pdf
+./2018/de/retail/mediamarkt-20181026_001.pdf
 ./2018/de/retail/pc_1006019999920234169.pdf
 ./2018/de/retail/rewe-35645636345.pdf
 ./2018/de/retail/wardow-20181112.pdf
 ./2018/fr/public transport/sncf-453653635.pdf
 ./2018/fr/restaurant/monoprix-325435432.pdf
 ./2018/us/hotel/venetian_434280912998.pdf
-./2018/us/public transport/bart-43253423.pdf
-./2018/us/public transport/bart-535245634.pdf
 ./2018/us/public transport/bart_20180908_004.pdf
 ./2018/us/public transport/bart_20180908_007.pdf
+./2018/us/public transport/bart-43253423.pdf
+./2018/us/public transport/bart-535245634.pdf
 ./2018/us/public transport/caltrain-425345423423.pdf
 ./2018/us/restaurant/applebees_8267120140431.pdf
 ./2018/us/restaurant/beerhaus_20181208_006.pdf
@@ -246,14 +246,21 @@
 ./2019/de/flights/norwegian_KQMDM9.pdf
 ./2019/de/flights/ryanair-FR2733.pdf
 ./2019/de/hotel/20190119_002.pdf
-./2019/de/hotel/20190202_THE MADISON HAMBURG.pdf
 ./2019/de/hotel/20190202_THE MADISON HAMBURG_001.pdf
-./2019/de/hotel/citadines-20190331_Invoice.pdf
+./2019/de/hotel/20190202_THE MADISON HAMBURG.pdf
 ./2019/de/hotel/citadines_08372561.pdf
-./2019/de/hotel/hampton-25789.pdf
+./2019/de/hotel/citadines-20190331_Invoice.pdf
 ./2019/de/hotel/hampton_20190411.pdf
 ./2019/de/hotel/hampton_24361.pdf
 ./2019/de/hotel/hampton_28646.pdf
+./2019/de/hotel/hampton-25789.pdf
+./2019/de/hotel/madison_497810.pdf
+./2019/de/hotel/madison_folio_g_cp_efolio5895702.pdf
+./2019/de/hotel/madison_folio_g_cp_efolio5895707.pdf
+./2019/de/hotel/madison_folio_g_cp_efolio5945547.pdf
+./2019/de/hotel/madison_folio_g_cp_efolio5972171.pdf
+./2019/de/hotel/madison_folio_g_cp_efolio5976009.pdf
+./2019/de/hotel/madison_folio_g_cp_efolio5991896.pdf
 ./2019/de/hotel/madison-489347.pdf
 ./2019/de/hotel/madison-490057.pdf
 ./2019/de/hotel/madison-490969.pdf
@@ -262,19 +269,12 @@
 ./2019/de/hotel/madison-496987.pdf
 ./2019/de/hotel/madison-502875.pdf
 ./2019/de/hotel/madison-5036666.pdf
-./2019/de/hotel/madison_497810.pdf
-./2019/de/hotel/madison_folio_g_cp_efolio5895702.pdf
-./2019/de/hotel/madison_folio_g_cp_efolio5895707.pdf
-./2019/de/hotel/madison_folio_g_cp_efolio5945547.pdf
-./2019/de/hotel/madison_folio_g_cp_efolio5972171.pdf
-./2019/de/hotel/madison_folio_g_cp_efolio5976009.pdf
-./2019/de/hotel/madison_folio_g_cp_efolio5991896.pdf
 ./2019/de/hotel/mercure-37816396.pdf
-./2019/de/hotel/motelone-524544306.pdf
 ./2019/de/hotel/motelone_20191111.pdf
 ./2019/de/hotel/motelone_20191118.pdf
-./2019/de/hotel/moxy-20191221_007.pdf
+./2019/de/hotel/motelone-524544306.pdf
 ./2019/de/hotel/moxy_20191221_006.pdf
+./2019/de/hotel/moxy-20191221_007.pdf
 ./2019/de/hotel/premierinn_GABCI19014325.pdf
 ./2019/de/miscellaneous/aral_20190901.pdf
 ./2019/de/public transport/bahn-190521752786.pdf
@@ -334,24 +334,35 @@
 ./2019/de/public transport/bahn-ZD7YDQ.pdf
 ./2019/de/public transport/bahn-ZHKBHV.pdf
 ./2019/de/public transport/bahn-ZT2B67.pdf
-./2019/de/restaurant/andria-20190529.pdf
 ./2019/de/restaurant/andria_20191116_001.pdf
+./2019/de/restaurant/andria-20190529.pdf
 ./2019/de/restaurant/chinarestaurant_20191116_003.pdf
 ./2019/de/restaurant/chinaswelt_20190929_001.pdf
 ./2019/de/restaurant/davidanddean-20190323_007.pdf
 ./2019/de/restaurant/deanandavid_20191026.pdf
-./2019/de/restaurant/deananddavid-20190217_001.pdf
-./2019/de/restaurant/deananddavid-20190223_001.pdf
-./2019/de/restaurant/deananddavid-20191026_002.pdf
 ./2019/de/restaurant/deananddavid_185229.pdf
 ./2019/de/restaurant/deananddavid_20190803_001.pdf
 ./2019/de/restaurant/deananddavid_20190810_001.pdf
 ./2019/de/restaurant/deananddavid_20190914_001.pdf
 ./2019/de/restaurant/deananddavid_20191019_015.pdf
+./2019/de/restaurant/deananddavid-20190217_001.pdf
+./2019/de/restaurant/deananddavid-20190223_001.pdf
+./2019/de/restaurant/deananddavid-20191026_002.pdf
 ./2019/de/restaurant/dhillons_20190418.pdf
 ./2019/de/restaurant/eltarascon-20191221.pdf
-./2019/de/restaurant/jimblock-20190217.pdf
+./2019/de/restaurant/jimblock_20190120.pdf
+./2019/de/restaurant/jimblock_20190202_002.pdf
+./2019/de/restaurant/jimblock_20190803.pdf
+./2019/de/restaurant/jimblock_20190817_001.pdf
+./2019/de/restaurant/jimblock_20190904.pdf
+./2019/de/restaurant/jimblock_20190914.pdf
+./2019/de/restaurant/jimblock_20191019_019.pdf
+./2019/de/restaurant/jimblock_20191019.pdf
+./2019/de/restaurant/jimblock_20191026_003.pdf
+./2019/de/restaurant/jimblock_20191123.pdf
+./2019/de/restaurant/jimblock_20191128.pdf
 ./2019/de/restaurant/jimblock-20190217_004.pdf
+./2019/de/restaurant/jimblock-20190217.pdf
 ./2019/de/restaurant/jimblock-20190223_002.pdf
 ./2019/de/restaurant/jimblock-20190323_008.pdf
 ./2019/de/restaurant/jimblock-20190323_010.pdf
@@ -361,23 +372,21 @@
 ./2019/de/restaurant/jimblock-20190523.pdf
 ./2019/de/restaurant/jimblock-20190612.pdf
 ./2019/de/restaurant/jimblock-20190622.pdf
-./2019/de/restaurant/jimblock_20190120.pdf
-./2019/de/restaurant/jimblock_20190202_002.pdf
-./2019/de/restaurant/jimblock_20190803.pdf
-./2019/de/restaurant/jimblock_20190817_001.pdf
-./2019/de/restaurant/jimblock_20190904.pdf
-./2019/de/restaurant/jimblock_20190914.pdf
-./2019/de/restaurant/jimblock_20191019.pdf
-./2019/de/restaurant/jimblock_20191019_019.pdf
-./2019/de/restaurant/jimblock_20191026_003.pdf
-./2019/de/restaurant/jimblock_20191123.pdf
-./2019/de/restaurant/jimblock_20191128.pdf
 ./2019/de/restaurant/kochspielhaus-20190323_005.pdf
 ./2019/de/restaurant/kolaile_20190608.pdf
 ./2019/de/restaurant/losteria_20190727.pdf
 ./2019/de/restaurant/losteria_20190825.pdf
 ./2019/de/restaurant/losteria_20191116_004.pdf
 ./2019/de/restaurant/luise_20190929.pdf
+./2019/de/restaurant/mcdonalds_20190202_001.pdf
+./2019/de/restaurant/mcdonalds_20190422.pdf
+./2019/de/restaurant/mcdonalds_20190428.pdf
+./2019/de/restaurant/mcdonalds_20190810_002.pdf
+./2019/de/restaurant/mcdonalds_20190810.pdf
+./2019/de/restaurant/mcdonalds_20190817.pdf
+./2019/de/restaurant/mcdonalds_20190901.pdf
+./2019/de/restaurant/mcdonalds_20191019_018.pdf
+./2019/de/restaurant/mcdonalds_20191124_003.pdf
 ./2019/de/restaurant/mcdonalds-20190217_003.pdf
 ./2019/de/restaurant/mcdonalds-20190217_004.pdf
 ./2019/de/restaurant/mcdonalds-20190323_006.pdf
@@ -386,24 +395,15 @@
 ./2019/de/restaurant/mcdonalds-20190614.pdf
 ./2019/de/restaurant/mcdonalds-20190720_014.pdf
 ./2019/de/restaurant/mcdonalds-20191221.pdf
-./2019/de/restaurant/mcdonalds_20190202_001.pdf
-./2019/de/restaurant/mcdonalds_20190422.pdf
-./2019/de/restaurant/mcdonalds_20190428.pdf
-./2019/de/restaurant/mcdonalds_20190810.pdf
-./2019/de/restaurant/mcdonalds_20190810_002.pdf
-./2019/de/restaurant/mcdonalds_20190817.pdf
-./2019/de/restaurant/mcdonalds_20190901.pdf
-./2019/de/restaurant/mcdonalds_20191019_018.pdf
-./2019/de/restaurant/mcdonalds_20191124_003.pdf
 ./2019/de/restaurant/mrmoto_20190119_001.pdf
 ./2019/de/restaurant/mrmoto_20191116.pdf
 ./2019/de/restaurant/noelsballroom_20190817_001.pdf
 ./2019/de/restaurant/osteria-20190323.pdf
 ./2019/de/restaurant/osteria-20190420_008.pdf
 ./2019/de/restaurant/osteria-20190609.pdf
+./2019/de/restaurant/peterpane_20191124.pdf
 ./2019/de/restaurant/peterpane-20190223.pdf
 ./2019/de/restaurant/peterpane-20190622_001.pdf
-./2019/de/restaurant/peterpane_20191124.pdf
 ./2019/de/restaurant/phoviet_20191019_001.pdf
 ./2019/de/restaurant/rohmuehle-20190217_002.pdf
 ./2019/de/restaurant/roses_20191019_002.pdf
@@ -412,15 +412,15 @@
 ./2019/de/restaurant/thebird-20190228.pdf
 ./2019/de/restaurant/zhazhaburger-20190225.pdf
 ./2019/de/retail/ansons_20190119.pdf
-./2019/de/retail/breuninger-20190330_001.pdf
 ./2019/de/retail/breuninger_20190119_003.pdf
+./2019/de/retail/breuninger-20190330_001.pdf
 ./2019/de/retail/ca-20191020.pdf
 ./2019/de/retail/deichmann_20190803_003.pdf
-./2019/de/retail/dm-20190330_002.pdf
 ./2019/de/retail/dm_20190803_006.pdf
+./2019/de/retail/dm-20190330_002.pdf
 ./2019/de/retail/frischeparadis_20190803_005.pdf
-./2019/de/retail/galeria-04335647394318.pdf
 ./2019/de/retail/galeria_20190803_004.pdf
+./2019/de/retail/galeria-04335647394318.pdf
 ./2019/de/retail/mediamarkt_40731877.pdf
 ./2019/de/retail/rewe_20190902.pdf
 ./2019/de/retail/saturn_20190817_002.pdf
@@ -429,9 +429,9 @@
 ./2019/ee/hotel/swissotel_377904.pdf
 ./2019/ee/restaurant/hesburger_645907.pdf
 ./2019/es/cafe/faborit_20190922_008.pdf
-./2019/es/cafe/starbucks_20190922.pdf
 ./2019/es/cafe/starbucks_20190922_003.pdf
 ./2019/es/cafe/starbucks_20190922_005.pdf
+./2019/es/cafe/starbucks_20190922.pdf
 ./2019/es/hotel/onlyyou_20190922_009.pdf
 ./2019/es/public transport/subway_20190916.pdf
 ./2019/es/restaurant/burgerking_20190922_001.pdf
@@ -449,13 +449,13 @@
 ./2019/hk/cafe/20190720_017.pdf
 ./2019/hk/cafe/20190720_018.pdf
 ./2019/hk/hotel/ozo-5056563.pdf
-./2019/hk/restaurant/20190720.pdf
 ./2019/hk/restaurant/20190720_003.pdf
 ./2019/hk/restaurant/20190720_004.pdf
 ./2019/hk/restaurant/20190720_006.pdf
 ./2019/hk/restaurant/20190720_007.pdf
 ./2019/hk/restaurant/20190720_008.pdf
 ./2019/hk/restaurant/20190720_012.pdf
+./2019/hk/restaurant/20190720.pdf
 ./2019/hk/retail/20190720_010.pdf
 ./2019/lt/public transport/vilniausmiestro-20190323.pdf
 ./2019/lt/restaurant/delano-20190323.pdf
@@ -519,17 +519,17 @@
 ./2019/us/hotel/hilton_3098434064.pdf
 ./2019/us/hotel/mystic-106247969.pdf
 ./2019/us/hotel/venetian-437991869934.pdf
-./2019/us/public transport/bart-16040508.pdf
-./2019/us/public transport/bart-18102616.pdf
 ./2019/us/public transport/bart_64514-18051616-2.pdf
 ./2019/us/public transport/bart_64514-18051616.pdf
+./2019/us/public transport/bart-16040508.pdf
+./2019/us/public transport/bart-18102616.pdf
 ./2019/us/public transport/caltrain_20190510.pdf
 ./2019/us/restaurant/cheesecake-20191221_003.pdf
 ./2019/us/restaurant/cowgirlcreamery-20190420_010.pdf
+./2019/us/restaurant/dennys_318879.pdf
 ./2019/us/restaurant/dennys-20190420_009.pdf
 ./2019/us/restaurant/dennys-20190420_013.pdf
 ./2019/us/restaurant/dennys-20191204.pdf
-./2019/us/restaurant/dennys_318879.pdf
 ./2019/us/restaurant/fatburger-20191203.pdf
 ./2019/us/restaurant/fiveguys_aaaxwhncacb5.pdf
 ./2019/us/restaurant/fiveguys_aaaxwhnjaebm.pdf
@@ -545,19 +545,19 @@
 ./2019/us/restaurant/superduperburger-20190420_008.pdf
 ./2019/us/retail/cocacola-20191221_001.pdf
 ./2019/us/retail/cvs-20190420_012.pdf
+./2019/us/retail/oldnavy_059340204213201905110270.pdf
 ./2019/us/retail/oldnavy-059343150871201904133755.pdf
 ./2019/us/retail/oldnavy-20191221_002.pdf
-./2019/us/retail/oldnavy_059340204213201905110270.pdf
 ./2019/us/retail/safeway_40001555198.pdf
 ./2019/us/retail/safeway_85001973167.pdf
 ./2019/us/retail/uniqlo-20190420_007.pdf
+./2019/us/retail/walgreens_20190510.pdf
+./2019/us/retail/walgreens_20190512.pdf
 ./2019/us/retail/walgreens-20190420_006.pdf
 ./2019/us/retail/walgreens-20191207.pdf
 ./2019/us/retail/walgreens-20191221_009.pdf
-./2019/us/retail/walgreens_20190510.pdf
-./2019/us/retail/walgreens_20190512.pdf
-./2019/us/retail/wholefoods-20190420_004.pdf
 ./2019/us/retail/wholefoods_500100364.pdf
+./2019/us/retail/wholefoods-20190420_004.pdf
 ./2019/us/tourist attraction/topgold-20191203.pdf
 ./2020/de/cafe/feiste-20200803.pdf
 ./2020/de/cafe/feiste-20200815.pdf
@@ -598,22 +598,22 @@
 ./2020/de/restaurant/deananddavid-20200928.pdf
 ./2020/de/restaurant/dimsum-20200216.pdf
 ./2020/de/restaurant/indiancrown_20200725.pdf
+./2020/de/restaurant/jimblock_20200116.pdf
 ./2020/de/restaurant/jimblock-20200130.pdf
 ./2020/de/restaurant/jimblock-20200216_004.pdf
 ./2020/de/restaurant/jimblock-20200307_003.pdf
 ./2020/de/restaurant/jimblock-20200307_009.pdf
 ./2020/de/restaurant/jimblock-20200315.pdf
-./2020/de/restaurant/jimblock_20200116.pdf
-./2020/de/restaurant/luise_20201006.pdf
 ./2020/de/restaurant/luise_20201006_002.pdf
+./2020/de/restaurant/luise_20201006.pdf
+./2020/de/restaurant/mcdonalds_20201016.pdf
+./2020/de/restaurant/mcdonalds_20201021_001.pdf
 ./2020/de/restaurant/mcdonalds-20200119.pdf
 ./2020/de/restaurant/mcdonalds-20200126.pdf
 ./2020/de/restaurant/mcdonalds-20200216_005.pdf
 ./2020/de/restaurant/mcdonalds-20200216_006.pdf
 ./2020/de/restaurant/mcdonalds-20200307.pdf
 ./2020/de/restaurant/mcdonalds-20200501.pdf
-./2020/de/restaurant/mcdonalds_20201016.pdf
-./2020/de/restaurant/mcdonalds_20201021_001.pdf
 ./2020/de/restaurant/noels_20200905.pdf
 ./2020/de/restaurant/noels_20201101.pdf
 ./2020/de/restaurant/osteria-20200125.pdf
@@ -628,19 +628,19 @@
 ./2020/de/retail/cyberport_20201125_Rechnung.pdf
 ./2020/de/retail/deichmann_20200716_001.pdf
 ./2020/de/retail/dm_20201014.pdf
-./2020/de/retail/hit-20200731.pdf
-./2020/de/retail/hit-20200803_001.pdf
-./2020/de/retail/hit_20200630.pdf
 ./2020/de/retail/hit_20200630_001.pdf
+./2020/de/retail/hit_20200630.pdf
 ./2020/de/retail/hit_20200703.pdf
-./2020/de/retail/hit_20200711.pdf
 ./2020/de/retail/hit_20200711_002.pdf
+./2020/de/retail/hit_20200711.pdf
 ./2020/de/retail/hit_20200716.pdf
 ./2020/de/retail/hit_20200717_001.pdf
-./2020/de/retail/hit_20200724.pdf
 ./2020/de/retail/hit_20200724_001.pdf
+./2020/de/retail/hit_20200724.pdf
 ./2020/de/retail/hit_20200905_001.pdf
 ./2020/de/retail/hit_20201104.pdf
+./2020/de/retail/hit-20200731.pdf
+./2020/de/retail/hit-20200803_001.pdf
 ./2020/de/retail/kamps_20201016_001.pdf
 ./2020/de/retail/netto_20200706_002.pdf
 ./2020/de/retail/penny_20200625_001.pdf
@@ -654,11 +654,11 @@
 ./2020/de/retail/rewe_20201114.pdf
 ./2020/de/retail/rewe_20201218.pdf
 ./2020/de/retail/rossmann_20200924_001.pdf
-./2020/de/retail/stadler_20200920.pdf
 ./2020/de/retail/stadler_20200920_001.pdf
+./2020/de/retail/stadler_20200920.pdf
 ./2020/de/retail/toom_20200706.pdf
-./2020/de/retail/unterwegs-20200314_002.pdf
 ./2020/de/retail/unterwegs_20201111.pdf
+./2020/de/retail/unterwegs-20200314_002.pdf
 ./2020/pl/cafe/costa-20200307_001.pdf
 ./2020/pl/cafe/starbucks-20200307_005.pdf
 ./2020/pl/restaurant/mandu-20200307_002.pdf
@@ -683,18 +683,18 @@
 ./2021/de/dm-20211022.pdf
 ./2021/de/dm-20211116_002.pdf
 ./2021/de/dm-20220114_001.pdf
-./2021/de/galeria-20210822.pdf
 ./2021/de/galeria-20210822_002.pdf
+./2021/de/galeria-20210822.pdf
 ./2021/de/globetrotter-20210717_002.pdf
 ./2021/de/grotta-20210717_004.pdf
 ./2021/de/hit-20210806.pdf
 ./2021/de/hit-20210908.pdf
 ./2021/de/hit-20210912_003.pdf
 ./2021/de/hm-20210702_003.pdf
-./2021/de/hotel/Invoice 21-0052-9972.pdf
-./2021/de/hotel/Invoice 21-0052-9973.pdf
 ./2021/de/hotel/hampton_20210824_byHillnii.pdf
 ./2021/de/hotel/hampton_20211124_Ofampteru.pdf
+./2021/de/hotel/Invoice 21-0052-9972.pdf
+./2021/de/hotel/Invoice 21-0052-9973.pdf
 ./2021/de/hotel/motelone_527999469.pdf
 ./2021/de/hugendubel-20210702_001.pdf
 ./2021/de/hugendubel-20210814_001.pdf
@@ -749,7 +749,6 @@
 ./2021/hr/20210828_RaCun br.pdf
 ./2021/hr/20210828_VALAMAR.pdf
 ./2021/hr/20210831_Hotel BOR.VNIK.pdf
-./2021/hr/20210906.pdf
 ./2021/hr/20210906_004.pdf
 ./2021/hr/20210906_005.pdf
 ./2021/hr/20210906_006.pdf
@@ -762,79 +761,75 @@
 ./2021/hr/20210906_015.pdf
 ./2021/hr/20210906_017.pdf
 ./2021/hr/20210906_019.pdf
+./2021/hr/20210906.pdf
 ./2021/hr/amarin-20210309.pdf
 ./2021/hr/ina-20210906_003.pdf
 ./2021/hr/ina-20210906_018.pdf
-./2021/us/bestbuy-20211211_006.pdf
-./2021/us/bestbuy-20211211_013.pdf
 ./2021/us/bestbuy_20211211_006.pdf
 ./2021/us/bestbuy_20211211_013.pdf
-./2021/us/bigboy-20211211_020.pdf
+./2021/us/bestbuy-20211211_006.pdf
+./2021/us/bestbuy-20211211_013.pdf
 ./2021/us/bigboy_20211211_020.pdf
+./2021/us/bigboy-20211211_020.pdf
 ./2021/us/coffeebean-20211211_016.pdf
 ./2021/us/cornerbakery-20211211_017.pdf
-./2021/us/cvs-20211211_003.pdf
-./2021/us/cvs-20211211_004.pdf
-./2021/us/cvs-20211211_009.pdf
 ./2021/us/cvs_20211211_003.pdf
 ./2021/us/cvs_20211211_004.pdf
 ./2021/us/cvs_20211211_009.pdf
-./2021/us/fiveguys-20211211_018.pdf
+./2021/us/cvs-20211211_003.pdf
+./2021/us/cvs-20211211_004.pdf
+./2021/us/cvs-20211211_009.pdf
 ./2021/us/fiveguys_20211211_018.pdf
+./2021/us/fiveguys-20211211_018.pdf
 ./2021/us/hotel/mgm_895557014.pdf
-./2021/us/inout-20211211_001.pdf
 ./2021/us/inout_20211211_001.pdf
+./2021/us/inout-20211211_001.pdf
 ./2021/us/mgm_895557014.pdf
-./2021/us/oldnavy-20211211_007.pdf
-./2021/us/oldnavy-20211211_008.pdf
-./2021/us/oldnavy-20211211_015.pdf
 ./2021/us/oldnavy_20211211_007.pdf
 ./2021/us/oldnavy_20211211_008.pdf
 ./2021/us/oldnavy_20211211_015.pdf
+./2021/us/oldnavy-20211211_007.pdf
+./2021/us/oldnavy-20211211_008.pdf
+./2021/us/oldnavy-20211211_015.pdf
 ./2021/us/pacificpark_20211211_016.pdf
-./2021/us/panda-20211211_012.pdf
 ./2021/us/panda_20211211_012.pdf
+./2021/us/panda-20211211_012.pdf
 ./2021/us/panera-20211211_017.pdf
 ./2021/us/panerabread_20211211_017.pdf
-./2021/us/ross-20211211_010.pdf
 ./2021/us/ross_20211211_010.pdf
-./2021/us/shakeshack-20211211.pdf
+./2021/us/ross-20211211_010.pdf
 ./2021/us/shakeshack_20211211.pdf
-./2021/us/snacks-20211211_002.pdf
-./2021/us/snacks-20211211_019.pdf
+./2021/us/shakeshack-20211211.pdf
 ./2021/us/snacks_20211211_002.pdf
 ./2021/us/snacks_20211211_019.pdf
-./2021/us/wholefoods-20211211_005.pdf
-./2021/us/wholefoods-20211211_011.pdf
+./2021/us/snacks-20211211_002.pdf
+./2021/us/snacks-20211211_019.pdf
 ./2021/us/wholefoods_20211211_005.pdf
 ./2021/us/wholefoods_20211211_011.pdf
+./2021/us/wholefoods-20211211_005.pdf
+./2021/us/wholefoods-20211211_011.pdf
 ./2022/de/adidas_20220507_003.pdf
-./2022/de/aldi-20220505.pdf
 ./2022/de/aldi_20220505.pdf
-./2022/de/amor-20220130.pdf
+./2022/de/aldi-20220505.pdf
 ./2022/de/amor_20220130.pdf
+./2022/de/amor-20220130.pdf
 ./2022/de/breuninger-20220507_003.pdf
-./2022/de/chinawhite-20220203.pdf
 ./2022/de/chinawhite_20220203.pdf
 ./2022/de/chinawhite_20221102.pdf
-./2022/de/chito-20220507.pdf
+./2022/de/chinawhite-20220203.pdf
 ./2022/de/chito_20220507.pdf
+./2022/de/chito-20220507.pdf
 ./2022/de/cloudfree_20221109_Invoice.pdf
 ./2022/de/cloudfree_20221212_Invoice.pdf
 ./2022/de/cyberport_20220730_Rechnung.pdf
 ./2022/de/cyberport_20220819_Rechnung.pdf
 ./2022/de/cyberport_20220907_Rechnung.pdf
-./2022/de/decathlon-20220507_001.pdf
 ./2022/de/decathlon_20220507_001.pdf
+./2022/de/decathlon-20220507_001.pdf
 ./2022/de/deichman_20220904.pdf
+./2022/de/deichmann_20220611.pdf
 ./2022/de/deichmann-20220611.pdf
 ./2022/de/deichmann-20220904.pdf
-./2022/de/deichmann_20220611.pdf
-./2022/de/dm-20220114.pdf
-./2022/de/dm-20220414_003.pdf
-./2022/de/dm-20220507(1).pdf
-./2022/de/dm-20220625.pdf
-./2022/de/dm-20220820.pdf
 ./2022/de/dm_20220114.pdf
 ./2022/de/dm_20220414_003.pdf
 ./2022/de/dm_20220507.pdf
@@ -844,110 +839,115 @@
 ./2022/de/dm_20221105.pdf
 ./2022/de/dm_20221210_007.pdf
 ./2022/de/dm_20221229.pdf
-./2022/de/fiveguys-20220607.pdf
+./2022/de/dm-20220114.pdf
+./2022/de/dm-20220414_003.pdf
+./2022/de/dm-20220507(1).pdf
+./2022/de/dm-20220625.pdf
+./2022/de/dm-20220820.pdf
 ./2022/de/fiveguys_20220607.pdf
+./2022/de/fiveguys-20220607.pdf
 ./2022/de/galeria-20220414_001.pdf
 ./2022/de/galeria-20220618.pdf
 ./2022/de/galleria_20220414_001.pdf
-./2022/de/ganos-20220604.pdf
 ./2022/de/ganos_20220604.pdf
-./2022/de/hit-20220607_002.pdf
-./2022/de/hit-20220813_001.pdf
+./2022/de/ganos-20220604.pdf
 ./2022/de/hit_20220607_002.pdf
 ./2022/de/hit_20220813_001.pdf
 ./2022/de/hit_20220919.pdf
-./2022/de/hm-20220414_003.pdf
+./2022/de/hit-20220607_002.pdf
+./2022/de/hit-20220813_001.pdf
 ./2022/de/hm_20220414_003.pdf
-./2022/de/indiancrown-20220416_001.pdf
+./2022/de/hm-20220414_003.pdf
 ./2022/de/indiancrown_20220416_001.pdf
-./2022/de/jimblock-20220607_001.pdf
+./2022/de/indiancrown-20220416_001.pdf
 ./2022/de/jimblock_20220607_001.pdf
+./2022/de/jimblock-20220607_001.pdf
 ./2022/de/joseph_20220507_004.pdf
 ./2022/de/josephpub-20220507_004.pdf
 ./2022/de/jospeh_20221022.pdf
-./2022/de/kimi-20220801_001.pdf
 ./2022/de/kimi_20220801_001.pdf
-./2022/de/lagrotta-20220414.pdf
+./2022/de/kimi-20220801_001.pdf
 ./2022/de/lagrotta_20220414.pdf
 ./2022/de/lagrotta_20221210_006.pdf
-./2022/de/luise-20220123.pdf
+./2022/de/lagrotta-20220414.pdf
 ./2022/de/luise_20220123.pdf
 ./2022/de/luise_20221008_001.pdf
+./2022/de/luise-20220123.pdf
 ./2022/de/markthalle_20220618.pdf
-./2022/de/mcdonalds-20220617_001.pdf
 ./2022/de/mcdonalds_20220617_001.pdf
 ./2022/de/mcdonalds_20221016_018.pdf
-./2022/de/mediamarkt-20220801_002.pdf
-./2022/de/mediamarkt-20220821.pdf
+./2022/de/mcdonalds-20220617_001.pdf
 ./2022/de/mediamarkt_20220801_002.pdf
 ./2022/de/mediamarkt_20220821.pdf
+./2022/de/mediamarkt-20220801_002.pdf
+./2022/de/mediamarkt-20220821.pdf
 ./2022/de/mediamartk_20221112.pdf
 ./2022/de/motelone_20220209.pdf
 ./2022/de/motelone_20220905.pdf
-./2022/de/natl-20220801_002.pdf
 ./2022/de/natl_20220801_002.pdf
+./2022/de/natl-20220801_002.pdf
 ./2022/de/obi_20221005_003.pdf
-./2022/de/olymp-20220109.pdf
-./2022/de/olymp-20220505_001.pdf
 ./2022/de/olymp_20220109.pdf
 ./2022/de/olymp_20220505_001.pdf
-./2022/de/pc-20220414_002.pdf
+./2022/de/olymp-20220109.pdf
+./2022/de/olymp-20220505_001.pdf
 ./2022/de/pc_20220414_002.pdf
-./2022/de/penny-20220603.pdf
+./2022/de/pc-20220414_002.pdf
 ./2022/de/penny_20220603.pdf
 ./2022/de/penny_20220916.pdf
+./2022/de/penny-20220603.pdf
 ./2022/de/phoviet_20221024.pdf
-./2022/de/pizzaturm-20220416.pdf
 ./2022/de/pizzaturm_20220416.pdf
 ./2022/de/pizzaturm_20221014.pdf
+./2022/de/pizzaturm-20220416.pdf
 ./2022/de/pushkin_20220807.pdf
 ./2022/de/puskin-20220807.pdf
-./2022/de/rewe-20220609.pdf
-./2022/de/rewe-20220611_001.pdf
-./2022/de/rewe-20220617.pdf
 ./2022/de/rewe_20220609.pdf
 ./2022/de/rewe_20220611_001.pdf
 ./2022/de/rewe_20220617.pdf
 ./2022/de/rewe_20221005_002.pdf
 ./2022/de/rewe_20221229_001.pdf
-./2022/de/stadler-20220213.pdf
-./2022/de/stadler_20220213.pdf
+./2022/de/rewe-20220609.pdf
+./2022/de/rewe-20220611_001.pdf
+./2022/de/rewe-20220617.pdf
 ./2022/de/stadler_20220213_001.pdf
+./2022/de/stadler_20220213.pdf
+./2022/de/stadler-20220213.pdf
 ./2022/de/starbucks_20220918_019.pdf
-./2022/de/toom-20220801_004.pdf
 ./2022/de/toom_20220801_004.pdf
 ./2022/de/toom_20221005_001.pdf
+./2022/de/toom-20220801_004.pdf
 ./2022/de/wachberg_20221005.pdf
-./2022/es/bastard-20220610_003.pdf
 ./2022/es/bastard_20220610_003.pdf
-./2022/es/ca-20220610_001.pdf
-./2022/es/ca-20220610_004.pdf
+./2022/es/bastard-20220610_003.pdf
 ./2022/es/ca_20220610_001.pdf
 ./2022/es/ca_20220610_004.pdf
-./2022/es/ciudad-20220610_004.pdf
+./2022/es/ca-20220610_001.pdf
+./2022/es/ca-20220610_004.pdf
 ./2022/es/ciudad_20220610_004.pdf
+./2022/es/ciudad-20220610_004.pdf
 ./2022/es/eurostars_20220516.pdf
 ./2022/es/fgv_20220531.pdf
 ./2022/es/fgv_20220610_005.pdf
-./2022/es/goiko-20220610_002.pdf
 ./2022/es/goiko_20220610_002.pdf
+./2022/es/goiko-20220610_002.pdf
 ./2022/es/grupo-20220610_010.pdf
 ./2022/es/grupodia_20220610_010.pdf
-./2022/es/manolo-20220610.pdf
 ./2022/es/manolo_20220610.pdf
+./2022/es/manolo-20220610.pdf
 ./2022/es/metro-20220610_005.pdf
 ./2022/es/metro-20220610_006.pdf
 ./2022/es/metro-20220610_010.pdf
 ./2022/es/pans-20220607_003.pdf
 ./2022/es/pans-20220610_009.pdf
-./2022/es/pumma-20220610_008.pdf
 ./2022/es/pumma_20220610_008.pdf
+./2022/es/pumma-20220610_008.pdf
 ./2022/es/tavalencia_20220531_001.pdf
 ./2022/es/tavalencia_20220531_002.pdf
 ./2022/es/tavalencia_20220610_006.pdf
 ./2022/es/tavalencia_20220610_010.pdf
-./2022/es/tgb-20220610_007.pdf
 ./2022/es/tgb_20220610_007.pdf
+./2022/es/tgb-20220610_007.pdf
 ./2022/gr/20220918_004.pdf
 ./2022/gr/20220918_008.pdf
 ./2022/gr/20220918_009.pdf
@@ -960,7 +960,6 @@
 ./2022/gr/divani_20220917.pdf
 ./2022/gr/foodwelove_20220918_007.pdf
 ./2022/gr/mailos_20220918_005.pdf
-./2022/gr/ticket_20220918.pdf
 ./2022/gr/ticket_20220918_001.pdf
 ./2022/gr/ticket_20220918_002.pdf
 ./2022/gr/ticket_20220918_003.pdf
@@ -968,11 +967,12 @@
 ./2022/gr/ticket_20220918_014.pdf
 ./2022/gr/ticket_20220918_015.pdf
 ./2022/gr/ticket_20220918_016.pdf
+./2022/gr/ticket_20220918.pdf
 ./2022/ir/20220801_003.pdf
-./2022/ir/fiveguys-20220722_001.pdf
-./2022/ir/fiveguys-20220813.pdf
 ./2022/ir/fiveguys_20220722_001.pdf
 ./2022/ir/fiveguys_20220813.pdf
+./2022/ir/fiveguys-20220722_001.pdf
+./2022/ir/fiveguys-20220813.pdf
 ./2022/ir/hilton_20220718.pdf
 ./2022/ir/skan-20220801.pdf
 ./2022/ir/starbucks_20220722.pdf
@@ -1016,13 +1016,13 @@
 ./2022/us/wholefoods_20221016_013.pdf
 ./2022/us/wynnsw_20221210_011.pdf
 ./2023/at/1515brewing_20231217_010.pdf
-./2023/at/Rechnung_1900016675.pdf
 ./2023/at/bibliothek_20231217_005.pdf
 ./2023/at/dachboden_20231217_020.pdf
 ./2023/at/gamingmuseum_20231217_011.pdf
 ./2023/at/hyatt_20231217_019.pdf
-./2023/at/obb_20231217.pdf
 ./2023/at/obb_20231217_012.pdf
+./2023/at/obb_20231217.pdf
+./2023/at/Rechnung_1900016675.pdf
 ./2023/at/schmetterling_20231217_006.pdf
 ./2023/at/taxi_20231217_001.pdf
 ./2023/at/wienerlienien_20231217_014.pdf
@@ -1030,8 +1030,8 @@
 ./2023/at/wienerlienien_20231217_016.pdf
 ./2023/at/wienerlinien_20231217_017.pdf
 ./2023/at/wienerriesenrad_20231217_008.pdf
-./2023/be/20231017.pdf
 ./2023/be/20231017_003.pdf
+./2023/be/20231017.pdf
 ./2023/be/docks_20231017_004.pdf
 ./2023/be/fiveguys_20231017_001.pdf
 ./2023/be/paul_20231017_002.pdf
@@ -1113,8 +1113,8 @@
 ./2023/de/ueding_20230320.pdf
 ./2023/de/uniqlo_20231005_004.pdf
 ./2023/de/vh_20230204.pdf
-./2023/nl/bk_20230712.pdf
 ./2023/nl/bk_20230712_001.pdf
+./2023/nl/bk_20230712.pdf
 ./2023/nl/dodo_20230531.pdf
 ./2023/nl/kfc_20230426.pdf
 ./2023/nl/restaurant_20230508.pdf
@@ -1131,17 +1131,17 @@
 ./2023/us/hilton_20230829.pdf
 ./2023/us/inout_20231209_003.pdf
 ./2023/us/jimmy_20231209_009.pdf
-./2023/us/moz_20231005.pdf
 ./2023/us/moz_20231005_001.pdf
+./2023/us/moz_20231005.pdf
 ./2023/us/oldnavy_20231003.pdf
 ./2023/us/panda_20231209_007.pdf
 ./2023/us/pizzakitchen_20231005_005.pdf
 ./2023/us/redwood_20231005_007.pdf
 ./2023/us/shakeshack_20231209_002.pdf
 ./2023/us/shell_20231005_003.pdf
-./2023/us/snacks_20231209.pdf
 ./2023/us/snacks_20231209_013.pdf
 ./2023/us/snacks_20231209_016.pdf
+./2023/us/snacks_20231209.pdf
 ./2023/us/starbucks_20231209_017.pdf
 ./2023/us/subway_20231209_012.pdf
 ./2023/us/topgolf_20231209_011.pdf
@@ -1151,6 +1151,11 @@
 ./2023/us/wynn_20231209_014.pdf
 ./2023/us/yellow_20231209_008.pdf
 ./2024/ca/20240909_Hilton.pdf
+./2024/ca/20240918_001.pdf
+./2024/ca/20240918_002.pdf
+./2024/ca/20241016_001.pdf
+./2024/ca/20241016_005.pdf
+./2024/ca/20241016_006.pdf
 ./2024/ca/allomoncoco_20240918_009.pdf
 ./2024/ca/ben_20240918_008.pdf
 ./2024/ca/cora_20240918_010.pdf
@@ -1164,6 +1169,9 @@
 ./2024/ca/lacocina_20240528_001.pdf
 ./2024/ca/oldnavy_20240918_012.pdf
 ./2024/ca/oldnavy_20240918_013.pdf
+./2024/ca/orca_20240528_004.pdf
+./2024/ca/orca_20240528.pdf
+./2024/ca/orca_20240529_002.pdf
 ./2024/ca/patisserie_20240918_005.pdf
 ./2024/ca/pizzeria_20240918_018.pdf
 ./2024/ca/tablerock_20240715_009.pdf
@@ -1172,10 +1180,28 @@
 ./2024/ca/timhorton_20240918_011.pdf
 ./2024/ca/timhorton_20240918_015.pdf
 ./2024/ca/uniqlo_20240715.pdf
+./2024/ca/up_pearson_20240715_003.pdf
 ./2024/cz/bageterie_20240715_015.pdf
 ./2024/cz/cloudone_25240713.pdf
 ./2024/cz/kravin_20240715_013.pdf
+./2024/cz/pid_20240715_014.pdf
+./2024/cz/pid_20240715_016.pdf
+./2024/cz/pid_20240715_017.pdf
+./2024/cz/pid_20240729.pdf
 ./2024/de/20240718_cyberport.pdf
+./2024/de/20241104_001.pdf
+./2024/de/20241104_002.pdf
+./2024/de/20241104_003.pdf
+./2024/de/20241104_004.pdf
+./2024/de/20241104_005.pdf
+./2024/de/20241104.pdf
+./2024/de/20241118_moTEL.onE.pdf
+./2024/de/20241119_001.pdf
+./2024/de/20241119_002.pdf
+./2024/de/20241119.pdf
+./2024/de/20241216_008.pdf
+./2024/de/20241224_002.pdf
+./2024/de/20241224_003.pdf
 ./2024/de/aral_20240926.pdf
 ./2024/de/blockhouse_20240528_007.pdf
 ./2024/de/brauhaus_20240420_001.pdf
@@ -1236,13 +1262,37 @@
 ./2024/nl/burgerbar_20240306.pdf
 ./2024/nl/happyitaly_20240306_001.pdf
 ./2024/nl/motelone_20240203.pdf
-./2024/se/20240211.pdf
 ./2024/se/20240211_006.pdf
+./2024/se/20240211.pdf
+./2024/se/20241216_018.pdf
+./2024/se/20241216_022.pdf
+./2024/se/20241216_027.pdf
+./2024/se/20250105_001.pdf
+./2024/se/20250105.pdf
 ./2024/se/bastardburger_20240210.pdf
 ./2024/se/bastardburger_20240211_005.pdf
 ./2024/se/jensen_20240211_002.pdf
 ./2024/se/maxburger_20240211_003.pdf
 ./2024/se/starbucks_20240211_004.pdf
+./2024/us/20241216_001.pdf
+./2024/us/20241216_002.pdf
+./2024/us/20241216_003.pdf
+./2024/us/20241216_004.pdf
+./2024/us/20241216_005.pdf
+./2024/us/20241216_006.pdf
+./2024/us/20241216_007.pdf
+./2024/us/20241216_009.pdf
+./2024/us/20241216_011.pdf
+./2024/us/20241216_012.pdf
+./2024/us/20241216_013.pdf
+./2024/us/20241216_014.pdf
+./2024/us/20241216_015.pdf
+./2024/us/20241216_016.pdf
+./2024/us/20241216_017.pdf
+./2024/us/20241216.pdf
+./2024/us/20250128_001.pdf
+./2024/us/20250128_002.pdf
+./2024/us/20250128_004 (1).pdf
 ./2024/us/cheesecakefactory_20240528_003.pdf
 ./2024/us/luckylouie_20240529_001.pdf
 ./2024/us/mcdonald_20240529.pdf
@@ -1250,3 +1300,130 @@
 ./2024/us/spaceneedle_20240528_005.pdf
 ./2024/us/wholefood_20240528_003.pdf
 ./2024/us/wholefoods_20240528_002.pdf
+./2025/ca/20250604_004.pdf
+./2025/ca/20250604_006.pdf
+./2025/ca/20250604_007.pdf
+./2025/ca/20250604_008.pdf
+./2025/ca/20250604_009.pdf
+./2025/ca/20250604_010.pdf
+./2025/ca/20250604_011.pdf
+./2025/ca/20250604_012.pdf
+./2025/ca/20250604_013.pdf
+./2025/ca/20250604_014.pdf
+./2025/ca/20250604_015.pdf
+./2025/ca/20250604_016.pdf
+./2025/ca/20250604_017.pdf
+./2025/ca/20250604_018.pdf
+./2025/ca/20250604_019 (1).pdf
+./2025/ca/20250604_019.pdf
+./2025/ca/20250604_029.pdf
+./2025/ca/20250604_030.pdf
+./2025/ca/20250604_031.pdf
+./2025/ca/20250604_033.pdf
+./2025/ca/20250604_034.pdf
+./2025/ca/20250604_035 (1).pdf
+./2025/ca/20250604_035.pdf
+./2025/ca/breka-20250604_032.pdf
+./2025/cz/14072025_The Cloud One Prague •Hybemskä 2140117.110 00 Praha  1.pdf
+./2025/cz/20250901_004.pdf
+./2025/cz/20251006_008.pdf
+./2025/cz/20251006_009.pdf
+./2025/de/06062025_Mr Jens Walter Druckdatum  06.06.2025 Friedrichstr.114A.pdf
+./2025/de/16052025_mOTELcj7 OflE.pdf
+./2025/de/20250107_mOTEL.pdf
+./2025/de/20250117.pdf
+./2025/de/20250218.pdf
+./2025/de/20250301.pdf
+./2025/de/20250319.pdf
+./2025/de/20250329_001 (1).pdf
+./2025/de/20250329_001.pdf
+./2025/de/20250329.pdf
+./2025/de/20250410_001.pdf
+./2025/de/20250412_001.pdf
+./2025/de/20250412.pdf
+./2025/de/20250413.pdf
+./2025/de/20250416.pdf
+./2025/de/20250418_001.pdf
+./2025/de/20250418_002.pdf
+./2025/de/20250419.pdf
+./2025/de/20250511_001.pdf
+./2025/de/20250512.pdf
+./2025/de/20250516_Rechnung.pdf
+./2025/de/20250604_002.pdf
+./2025/de/20250604_005.pdf
+./2025/de/20250604_022.pdf
+./2025/de/20250604_023.pdf
+./2025/de/20250604_026.pdf
+./2025/de/20250608_001 (1).pdf
+./2025/de/20250608_001.pdf
+./2025/de/20250608.pdf
+./2025/de/20250617_cyberport_001.pdf
+./2025/de/20250617_cyberport.pdf
+./2025/de/20250701_001.pdf
+./2025/de/20250701_002.pdf
+./2025/de/20250701.pdf
+./2025/de/20250728.pdf
+./2025/de/20250821.pdf
+./2025/de/20250901_003.pdf
+./2025/de/20250901_005.pdf
+./2025/de/20250917.pdf
+./2025/de/20251006_003.pdf
+./2025/de/20251006_004.pdf
+./2025/de/20251006.pdf
+./2025/de/20251007.pdf
+./2025/de/20251114.pdf
+./2025/de/20251123.pdf
+./2025/de/20251216.pdf
+./2025/de/auerbach-20251024.pdf
+./2025/de/ca-20251114_002.pdf
+./2025/de/frittenwerk-20251219_008.pdf
+./2025/de/herkules-20251219_012.pdf
+./2025/de/hofbraeu-20251114_001.pdf
+./2025/de/hugendubel-20251023_001.pdf
+./2025/de/josephpub-20251228.pdf
+./2025/de/kaufland-20251219_009.pdf
+./2025/de/luise-20251006_007.pdf
+./2025/de/mutterland-20251105.pdf
+./2025/de/phoviet-20251114_002.pdf
+./2025/de/phoviet-20251223.pdf
+./2025/de/piccolo-20251219_010.pdf
+./2025/de/pizzaturm-20251128.pdf
+./2025/de/stadler-20251228.pdf
+./2025/de/star-20250117_001.pdf
+./2025/de/toom-20251006_005.pdf
+./2025/de/toom-20251219_013.pdf
+./2025/nl/20250325.pdf
+./2025/nl/20250418.pdf
+./2025/nl/20250901.pdf
+./2025/nl/20250903.pdf
+./2025/se/20250729_002.pdf
+./2025/se/20250729-2.pdf
+./2025/se/20250729.pdf
+./2025/se/20251006_004-2.pdf
+./2025/se/20251006_006.pdf
+./2025/se/20251006_007.pdf
+./2025/se/bastard-20251006_001.pdf
+./2025/se/max-20251006_002.pdf
+./2025/se/uniqlo-20251006_002.pdf
+./2025/uk/20250409.pdf
+./2025/uk/20250410.pdf
+./2025/uk/20250503_001.pdf
+./2025/uk/20250503_002.pdf
+./2025/uk/20250503_003.pdf
+./2025/uk/20250503_004.pdf
+./2025/uk/20250503.pdf
+./2025/us/07052026_LAS VEGAS.pdf
+./2025/us/20250604_001.pdf
+./2025/us/20250604_003.pdf
+./2025/us/20250604_020.pdf
+./2025/us/20250604_024.pdf
+./2025/us/20251209_004.pdf
+./2025/us/20251209_006.pdf
+./2025/us/20251209_008.pdf
+./2025/us/20251209.pdf
+./2025/us/expresso-20251209_005.pdf
+./2025/us/giordanos-20251209_003.pdf
+./2025/us/grandlux-20251209_001.pdf
+./2025/us/inout-20251209_006.pdf
+./2025/us/outback-20251209_007.pdf
+./2025/us/walgreens-20251209_005.pdf
